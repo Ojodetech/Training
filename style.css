@@ -1,0 +1,198 @@
+body {
+  background: 
+    linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+    url('https://images.pexels.com/photos/8541879/pexels-photo-8541879.jpeg');
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-position: center;
+  color: white;
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+h1 {
+  text-align: center;
+  font-size: 3em;
+  margin-top: 40px;
+  color: #006600; /* dark green for contrast */
+  text-shadow: 1px 1px 2px #99cc99;
+}
+p {
+  text-align: center;
+  font-size: 1.5em;
+  color: #003300;
+  margin: 20px;
+  padding: 10px;
+}
+
+a {
+  display: block;
+  width: fit-content;
+  margin: 20px auto;
+  padding: 12px 24px;
+  background-color: #339966;
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+
+a:hover {
+  background-color: #26734d;
+}
+#skills {
+  padding: 40px 20px;
+  background-color: #e0f2f1;
+  text-align: center;
+}
+
+#skills h2 {
+  color: #00695c;
+  margin-bottom: 30px;
+}
+
+.skill {
+  margin-bottom: 20px;
+}
+
+
+.skill span {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 5px;
+  color: #004d40;
+}
+
+.bar {
+  background-color: #c8e6c9;
+  border-radius: 20px;
+  overflow: hidden;
+  height: 20px;
+  width: 80%;
+  margin: 0 auto;
+}
+
+.fill {
+  height: 100%;
+  background-color: #388e3c;
+  border-radius: 20px 0 0 20px;
+}
+
+#about {
+  padding: 50px 20px;
+  text-align: center;
+  color: #0b3d0b; /* Dark green text for contrast */
+}
+
+#about h2 {
+  color: #0b3d0b;
+  margin-bottom: 20px;
+}
+
+#about p {
+  font-size: 1.2em;
+  margin-bottom: 15px;
+  line-height: 1.5;
+}
+.cv-download {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 12px 24px;
+  background-color: #228B22; /* forest green */
+  color: white;
+  text-decoration: none;
+  border-radius: 6px;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+
+.cv-download:hover {
+  background-color: #196619; /* darker green */
+}
+#skills {
+  padding: 40px 20px;
+  background-color: #dff0d8; /* matches light green background */
+  text-align: center;
+}
+
+#skills h2 {
+  font-size: 2rem;
+  margin-bottom: 30px;
+}
+
+.skills-container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 40px;
+}
+
+.skill {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.skill-name {
+  margin-bottom: 10px;
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+
+/* Pure CSS circular progress bar style */
+.pie {
+  --size: 100px;
+  width: var(--size);
+  height: var(--size);
+  border-radius: 50%;
+  background:
+    conic-gradient(
+      #228B22 calc(var(--percentage) * 1%),
+      #eee 0
+    );
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  color: #333;
+  font-size: 1.2rem;
+  position: relative;
+}
+
+.pie::after {
+  content: attr(style);
+  content: attr(--percentage) '%';
+  position: absolute;
+}
+#contact {
+  background-color: #dff0d8; /* same light green */
+  padding: 40px 20px;
+  text-align: center;
+}
+
+#contact h2 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+
+#contact p {
+  font-size: 1rem;
+  margin-bottom: 10px;
+}
+
+.contact-details a {
+  color: #006400;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.contact-details a:hover {
+  text-decoration: underline;
+}
+
+
+
+
+
